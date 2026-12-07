@@ -131,6 +131,23 @@ Solution :
 ### Format du fichier
 Utiliser **CSV** (format ouvert, non propriétaire). Ce format permet la génération des **prévisualisations** et **datavisualisations automatiques** sur data.gouv.fr.
 
+### Taille et volumétrie du fichier
+
+Il n'existe pas de limite en nombre de lignes pour bénéficier des
+fonctionnalités de prévisualisation et d'exploration (Explore)
+sur data.gouv.fr.
+
+Les limites portent uniquement sur la taille du fichier et
+dépendent du format de la ressource.
+
+Consulter les seuils applicables dans la
+[documentation de l'API tabulaire de data.gouv.fr](https://www.data.gouv.fr/dataservices/api-tabulaire-data-gouv-fr-beta).
+
+Pour les données pluriannuelles présentant une structure homogène,
+privilégier, lorsque cela est pertinent, une ressource unique
+intégrant une colonne `annee`, afin de faciliter l'interrogation
+et la réutilisation des données.
+
 ### Noms de champs
 
 #### Longueur
